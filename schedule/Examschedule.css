@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: rgb(111, 13, 240);
+}
+
+.wrapper {
+    width: 500px;
+    background-color: aliceblue;
+}
+
+.wrapper header {
+    display: flex;
+    align-items: center;
+    padding: 25px 30px 10px;
+    justify-content: space-between;
+}
+
+header .current-date {
+    font-size: 1.45rem;
+    font-weight: 1000;
+}
+
+header .icons span {
+    height: 38px;
+    width: 38px;
+    color: darkgrey;
+    font-size: 1.9rem;
+    margin: 0 1px;
+    cursor: pointer;
+    text-align: center;
+    line-height: 38px;
+    border-radius: 50%;
+    background-color: rgb(240, 248, 248);
+}
+
+header .icons span:hover {
+    background: white;
+}
+
+header .icons span:last-child {
+    margin-right: -10px;
+}
+
+.calendar {
+    padding: 20px;
+}
+
+.calendar ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.days {
+    margin-bottom: 20px;
+}
+
+.weeks li {
+    font-weight: 700;
+}
+
+.days li {
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+.days li.inactive {
+    color: #616868;
+}
+
+.days li.active {
+    color: #e71515;
+}
+
+.days li::before {
+    position: absolute;
+    content: "";
+    height: 40px;
+    width: 40px;
+    top: 50%;
+    left: 50%;
+    z-index: -1; 
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+}
+
+.days li:hover::before {
+    background: rgb(51, 255, 0);
+}
+
+.days li.active::before {
+    background: #da20b1;
+}
+
+.calendar ul li {
+    width: calc(100% / 7);
+}

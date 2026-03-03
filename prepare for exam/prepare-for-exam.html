@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prepare for Exam</title>
+  <link rel="stylesheet" href="xoop.css">  <style>
+    /* Container */
+    .container {
+      display: flex;
+      justify-content: center; /* Center the form content horizontally */
+      width: 300px;
+      margin: auto;
+      transform: translateY(+50%);
+    }
+
+    /* Form wrapper */
+    .form-content {
+      background-color: rgb(211, 207, 245);
+      padding: 20px;
+      width: 300px;  /* Adjust width as needed */
+      border: 1px solid #ccc;
+      border-radius: 10px;  /* Add rounded corners */
+    }
+
+    /* Form */
+    form {
+      display: flex;
+      flex-direction: column;  /* Stack form elements vertically */
+      gap: 10px;               /* Add space between form elements */
+    }
+
+    /* Input fields */
+    input[type="text"],
+    input[type="password"] {
+      width: 90%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 10px;  /* Add slight rounded corners to input fields */
+    }
+
+    /* Submit button */
+    button[type="submit"] {
+      background-color: blue;  /* Green color */
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      width: 50%;
+      margin: 0 auto;  /* Center the button horizontally */
+    }
+	 label {
+      text-align: center;
+    }
+	h1{
+	text-align:center;
+	text-align:bottom;
+	}
+	
+  </style>
+</head>
+<body>
+<h1> PREPARE FOR YOUR EXAM</h1>
+  <div class="container">
+    <div class="form-content">
+      <form action="form_handler.php" method="post" id="prepare-for-exam">  
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="password">Session Key</label>
+        <input type="password" id="password" name="password" required>
+
+        <button type="submit">Start Exam</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

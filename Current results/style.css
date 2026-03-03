@@ -1,0 +1,116 @@
+/* fonts */
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap");
+* {
+    font-family: "Ubuntu", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+#container{
+
+    position: static;
+    display:flex;
+    width:100%;
+    background: #041B2D;
+    
+    
+}
+h2{
+    display: flex;
+    font-size: 1.75em;
+    color:white;
+    text-align: center;
+    padding:5%;
+    justify-content: center;
+}
+#resultContainer,#stsContainer{
+    flex:1;
+}
+
+#resultContainer{
+
+    
+   background-color:white;
+   min-height: 100vh;
+}
+
+#stsContainer{
+    display: grid;
+    grid-column: auto;
+    align-content: center;
+    justify-content: center;
+    
+    background-color:#041B2D;
+    
+    
+}
+
+#resultContainer label{
+    
+    display: inline-block;
+    text-align: center;
+    color:white;
+    font-weight: 450;
+    border-radius:5px;
+
+    width:40%;
+    height:50px;
+    padding-top:10px;
+    margin:8px 0 0 20px;
+    background-color: rgb(46, 4, 66);
+  
+    
+
+
+   
+}
+
+#stsContainer label{
+    
+    display: inline-block;
+    font-size:1em;
+    font-weight: 800;
+    color:#041B2D;
+    text-align: center;
+    width:75%;
+    height:50px;
+    padding:5px;
+    margin:8px 0 0 20px;
+    border:2px solid white;
+    border-radius:5px;
+    background-color:#428cd4;
+  
+    
+
+
+   
+}
+
+.navBtn{
+    display: inline-block;
+    text-align: center;
+    color:white;
+    font-weight: 450;
+    border:none;
+    border-radius:12px;
+    width:35%;
+    height:50px;
+    padding:5px;
+    margin:12px 0 0 30px;
+    
+
+}
+
+#sprtBtn{
+    background-color:#ff9cda;
+}
+
+#rtnBtn{
+    background-color: #ea4492; ;
+}

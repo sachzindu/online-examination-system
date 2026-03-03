@@ -1,0 +1,58 @@
+.outer-container {
+    display: flex; /* Use flexbox */
+    justify-content: space-between; /* Space elements evenly */
+    gap: 20px; /* Add gap between elements */
+	border-radius: 10px;
+}
+
+.outer-div {
+  width: 500px;
+  border: 1px solid #ccc;
+  margin: 0 auto;  padding: 10px;
+  background-color: rgb(79, 104, 245);
+  text-align : center;
+  border-radius: 10px;
+}
+
+.inner-div {
+  background-color: rgb(211, 207, 245);
+  padding: 17px;
+  margin: 10px;
+  text-align:left;
+  text-align: justify;
+  border-radius: 10px;
+}
+input[type="text"]
+ {
+      width: 90%;
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 10px;  
+    }
+form input[type="email"] {
+  width: 90%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+textarea{
+  width: 90%;
+  height:50%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+button[type="submit"] {
+      background-color: black; 
+      color: white;
+      padding: 2px 2px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      width: 50%;
+      margin: 0 auto;  
+	  
+    }
+ul{
+	align:left;
+}

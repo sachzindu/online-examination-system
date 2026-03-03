@@ -1,0 +1,96 @@
+/* fonts */
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap");
+* {
+    font-family: "Ubuntu", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   min-height:100vh;
+   min-width:100vh;
+   overflow-x:hidden;
+   background-color: #041B2D;
+}
+.container {
+    display: flex; /* Enables flexbox for child elements */
+  flex-direction: column; /*vertical positioning of elements*/
+  align-items: center;
+}
+
+.labelContainer {
+    min-width:550px;
+}
+
+.label {
+    width:300px;
+    height:40px;
+    margin-top:10px;
+    margin-bottom:6px;
+    padding-top:8px;
+    border:none;
+    outline:none;
+    text-align: center;
+    color:white;
+    font-weight:500;
+    border-radius:7px;
+
+    
+}
+
+#correct{
+    background-color: #ff9cda;
+}
+
+#incorrect{
+    background-color: #ea4492; 
+}
+
+.answersDiv {
+    display:flex;
+    flex-direction: column;
+    column-width: 300;
+    padding-right:10px;
+    padding-bottom:10px;
+    margin:10px;
+    min-width:500px;
+    min-height:200px;
+    max-height: auto;
+    background-color:none;
+
+    border:none;
+    border-radius:6px;
+    
+}
+
+.ansLabel{
+    margin-top:10px;
+    margin-bottom:3px;
+    margin-left:15px;
+    padding-top:8px;
+    padding-left:200px;
+     min-width:200px;
+    height:40px;
+    color:white;
+    font-weight:500;
+    background-color: #ff9cda;
+    border-radius: 7px;
+
+    
+}
+
+#returnButton{
+    width:100px;
+    height:28px;
+    background-color:#00439a;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    border:none;
+    outline:none;
+    color:white;
+    font-weight:400;
+}
+
+
+
